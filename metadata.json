@@ -1,0 +1,6 @@
+{
+  "name": "TradeProfit AI",
+  "description": "L'assistant intelligent de calcul des coûts, de fixation des prix et de rentabilité pour les importateurs et commerçants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
